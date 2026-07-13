@@ -1,5 +1,5 @@
 body{
-    background-color: lightyellow;
+    background-color: White;
     font-family:Arial,Sans-Serif;
 }
 h1{
@@ -7,6 +7,6 @@ h1{
     text-align:center;
 }
 p{
-    color:green;
+    color:Black;
     font-size: 20px;
 }
